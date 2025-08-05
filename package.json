@@ -1,0 +1,27 @@
+{
+  "name": "hello",
+  "version": "1.0.0",
+  "description": "testing modules",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "NODE_PATH=src node src/index.js",
+    "dev": "NODE_PATH=src nodemon src/index.js",
+    "migrate": "node migrations/001_create_tables.js",
+    "build": "bun build src/index.js --outdir=dist --minify",
+    "test": "bun test"
+  },
+  "author": "Zaenal Alfian",
+  "license": "ISC",
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@hapi/hapi": "^21.4.0",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.1",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
